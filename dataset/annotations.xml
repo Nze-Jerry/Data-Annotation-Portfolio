@@ -1,0 +1,97 @@
+<?xml version='1.0' encoding='utf-8'?>
+<annotations>
+  <version>1.1</version>
+  <meta>
+    <task>
+      <name>Synthetic road-object practice</name>
+      <size>12</size>
+      <mode>annotation</mode>
+      <labels>
+        <label>
+          <name>vehicle</name>
+          <type>rectangle</type>
+          <color>#478bc8</color>
+          <attributes />
+        </label>
+        <label>
+          <name>pedestrian</name>
+          <type>rectangle</type>
+          <color>#e79a49</color>
+          <attributes />
+        </label>
+        <label>
+          <name>traffic_sign</name>
+          <type>rectangle</type>
+          <color>#d55b57</color>
+          <attributes />
+        </label>
+      </labels>
+    </task>
+  </meta>
+  <image id="0" name="road_01.png" width="640" height="360">
+    <box label="vehicle" source="manual" occluded="0" xtl="84" ytl="197" xbr="212" ybr="245" z_order="0" />
+    <box label="pedestrian" source="manual" occluded="0" xtl="263" ytl="142" xbr="288" ybr="211" z_order="0" />
+    <box label="traffic_sign" source="manual" occluded="0" xtl="530" ytl="72" xbr="577" ybr="157" z_order="0" />
+    <box label="vehicle" source="manual" occluded="0" xtl="402" ytl="265" xbr="514" ybr="311" z_order="0" />
+  </image>
+  <image id="1" name="road_02.png" width="640" height="360">
+    <box label="vehicle" source="manual" occluded="0" xtl="69" ytl="196" xbr="202" ybr="244" z_order="0" />
+    <box label="pedestrian" source="manual" occluded="0" xtl="270" ytl="142" xbr="295" ybr="211" z_order="0" />
+    <box label="traffic_sign" source="manual" occluded="0" xtl="529" ytl="72" xbr="576" ybr="157" z_order="0" />
+  </image>
+  <image id="2" name="road_03.png" width="640" height="360">
+    <box label="vehicle" source="manual" occluded="0" xtl="88" ytl="195" xbr="219" ybr="243" z_order="0" />
+    <box label="pedestrian" source="manual" occluded="0" xtl="273" ytl="142" xbr="298" ybr="211" z_order="0" />
+    <box label="traffic_sign" source="manual" occluded="0" xtl="523" ytl="72" xbr="570" ybr="157" z_order="0" />
+    <box label="vehicle" source="manual" occluded="0" xtl="395" ytl="265" xbr="507" ybr="311" z_order="0" />
+  </image>
+  <image id="3" name="road_04.png" width="640" height="360">
+    <box label="vehicle" source="manual" occluded="0" xtl="70" ytl="205" xbr="192" ybr="253" z_order="0" />
+    <box label="pedestrian" source="manual" occluded="0" xtl="276" ytl="142" xbr="301" ybr="211" z_order="0" />
+    <box label="traffic_sign" source="manual" occluded="0" xtl="522" ytl="72" xbr="569" ybr="157" z_order="0" />
+  </image>
+  <image id="4" name="road_05.png" width="640" height="360">
+    <box label="vehicle" source="manual" occluded="0" xtl="85" ytl="208" xbr="213" ybr="256" z_order="0" />
+    <box label="pedestrian" source="manual" occluded="0" xtl="292" ytl="142" xbr="317" ybr="211" z_order="0" />
+    <box label="traffic_sign" source="manual" occluded="0" xtl="538" ytl="72" xbr="585" ybr="157" z_order="0" />
+    <box label="vehicle" source="manual" occluded="0" xtl="381" ytl="265" xbr="493" ybr="311" z_order="0" />
+  </image>
+  <image id="5" name="road_06.png" width="640" height="360">
+    <box label="vehicle" source="manual" occluded="0" xtl="62" ytl="198" xbr="184" ybr="246" z_order="0" />
+    <box label="pedestrian" source="manual" occluded="0" xtl="280" ytl="142" xbr="305" ybr="211" z_order="0" />
+    <box label="traffic_sign" source="manual" occluded="0" xtl="526" ytl="72" xbr="573" ybr="157" z_order="0" />
+  </image>
+  <image id="6" name="road_07.png" width="640" height="360">
+    <box label="vehicle" source="manual" occluded="0" xtl="65" ytl="196" xbr="181" ybr="244" z_order="0" />
+    <box label="pedestrian" source="manual" occluded="0" xtl="272" ytl="142" xbr="297" ybr="211" z_order="0" />
+    <box label="traffic_sign" source="manual" occluded="0" xtl="531" ytl="72" xbr="578" ybr="157" z_order="0" />
+    <box label="vehicle" source="manual" occluded="0" xtl="385" ytl="265" xbr="497" ybr="311" z_order="0" />
+  </image>
+  <image id="7" name="road_08.png" width="640" height="360">
+    <box label="vehicle" source="manual" occluded="0" xtl="68" ytl="209" xbr="202" ybr="257" z_order="0" />
+    <box label="pedestrian" source="manual" occluded="0" xtl="279" ytl="142" xbr="304" ybr="211" z_order="0" />
+    <box label="traffic_sign" source="manual" occluded="0" xtl="528" ytl="72" xbr="575" ybr="157" z_order="0" />
+  </image>
+  <image id="8" name="road_09.png" width="640" height="360">
+    <box label="vehicle" source="manual" occluded="0" xtl="78" ytl="197" xbr="190" ybr="245" z_order="0" />
+    <box label="pedestrian" source="manual" occluded="0" xtl="277" ytl="142" xbr="302" ybr="211" z_order="0" />
+    <box label="traffic_sign" source="manual" occluded="0" xtl="534" ytl="72" xbr="581" ybr="157" z_order="0" />
+    <box label="vehicle" source="manual" occluded="0" xtl="414" ytl="265" xbr="526" ybr="311" z_order="0" />
+  </image>
+  <image id="9" name="road_10.png" width="640" height="360">
+    <box label="vehicle" source="manual" occluded="0" xtl="70" ytl="208" xbr="184" ybr="256" z_order="0" />
+    <box label="pedestrian" source="manual" occluded="0" xtl="278" ytl="142" xbr="303" ybr="211" z_order="0" />
+    <box label="traffic_sign" source="manual" occluded="0" xtl="521" ytl="72" xbr="568" ybr="157" z_order="0" />
+  </image>
+  <image id="10" name="road_11.png" width="640" height="360">
+    <box label="vehicle" source="manual" occluded="0" xtl="88" ytl="206" xbr="209" ybr="254" z_order="0" />
+    <box label="pedestrian" source="manual" occluded="0" xtl="263" ytl="142" xbr="288" ybr="211" z_order="0" />
+    <box label="traffic_sign" source="manual" occluded="0" xtl="537" ytl="72" xbr="584" ybr="157" z_order="0" />
+    <box label="vehicle" source="manual" occluded="0" xtl="409" ytl="265" xbr="521" ybr="311" z_order="0" />
+  </image>
+  <image id="11" name="road_12.png" width="640" height="360">
+    <box label="vehicle" source="manual" occluded="0" xtl="77" ytl="198" xbr="200" ybr="246" z_order="0" />
+    <box label="pedestrian" source="manual" occluded="0" xtl="271" ytl="142" xbr="296" ybr="211" z_order="0" />
+    <box label="traffic_sign" source="manual" occluded="0" xtl="536" ytl="72" xbr="583" ybr="157" z_order="0" />
+  </image>
+</annotations>
